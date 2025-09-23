@@ -74,6 +74,7 @@ export default function App(appProps) {
     Cookies.set("favoriteRoom", newFavoriteRoom);
   };
 
+  
   const props = {
     ...pageProps,
     rooms,
